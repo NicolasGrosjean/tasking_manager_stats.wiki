@@ -7,5 +7,5 @@ The objective of this wiki is to provide you more explanation about the project 
 * Roadmap
 
 # Documentation
-* How to create a video with the generated images
+* [How to create a video with the generated images](https://github.com/NicolasGrosjean/tasking_manager_stats/wiki/How-to-create-a-video-with-the-generated-images)
 
