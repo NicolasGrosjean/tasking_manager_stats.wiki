@@ -22,7 +22,7 @@ The CartONG Missing Map team is interested by
 * Regular mapathon contributor
 
 **Contributions**
-* Time spent in validation on squares mapped by mapathon project
+* Time spent in validation by mapathon project
 * Time spent in contribution by project
 
 **Aggregation**
