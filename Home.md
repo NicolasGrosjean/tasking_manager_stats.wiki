@@ -4,7 +4,7 @@ The objective of this wiki is to provide you more explanation about the project 
 
 # The project
 * History
-* Roadmap
+* [Roadmap](https://github.com/NicolasGrosjean/tasking_manager_stats/wiki/Roadmap)
 
 # Documentation
 * [How to create a video from the generated images with OpenShot Video Editor](https://github.com/NicolasGrosjean/tasking_manager_stats/wiki/How-to-create-a-video-from-the-generated-images-with-OpenShot-Video-Editor)
