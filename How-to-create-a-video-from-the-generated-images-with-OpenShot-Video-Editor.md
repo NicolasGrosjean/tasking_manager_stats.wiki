@@ -58,6 +58,10 @@ Remove the second part of the music by clicking on the arrow and selecting the c
 
 ![Remove music end](https://github.com/NicolasGrosjean/tasking_manager_stats/blob/master/doc/Video_creation_9.png)
 
+Do have a better style you should fade out (decrease volume) at the end.
+To do it simply right-click on the music, choose Volume, then End of Clip and finally Fade out Slow.
+You should see some green bar at the end of the music.
+
 Test the video of the previewer.
 
 ![Test video](https://github.com/NicolasGrosjean/tasking_manager_stats/blob/master/doc/Video_creation_10.png)
